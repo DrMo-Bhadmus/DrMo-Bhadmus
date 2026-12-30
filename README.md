@@ -1,36 +1,56 @@
 <div align="center">
 
-# Mohammed Bhadmus
+<img src="./assets/banner.svg" alt="Mohammed Bhadmus — Think. Design. Engineer." width="100%">
 
-**Mathematics / Software / Intelligent systems**
-
-From mathematical foundations to useful systems. Mathematics Education graduate, teacher and aspiring AI and robotics engineer based in Lagos.
-
-[Portfolio](https://mobhadmus.vercel.app/) · [All repositories](https://github.com/DrMo-Bhadmus?tab=repositories)
+[**Portfolio**](https://mobhadmus.vercel.app/) · [Browse repositories](https://github.com/DrMo-Bhadmus?tab=repositories)
 
 </div>
 
-## 01 / Featured project
+## About me
 
-<a href="https://github.com/DrMo-Bhadmus/Ophir-Department-Contract"><img src="./assets/registry.svg" alt="Ophir-Department-Contract conceptual illustration" width="640"></a><br><a href="https://github.com/DrMo-Bhadmus/Ophir-Department-Contract"><strong>Ophir-Department-Contract</strong></a><br>Solidity exercise modelling department headcounts with structs, mappings, inheritance and a contract factory.<br><sub>Solidity · ★ 0 · Forks 1</sub>
+**First-principles thinker. Building at the intersection of mathematics, intelligence, engineering and product.**
 
-## 02 / Selected experiments
+I’m Mohammed Bhadmus, a mathematics education graduate from Lagos State University. I teach mathematics and build software in Lagos, Nigeria.
 
-<table width="100%">
-<tr><td width="50%" valign="top"><a href="https://github.com/DrMo-Bhadmus/Random-select-code-with-Python."><img src="./assets/probability.svg" alt="Random-select-code-with-Python. conceptual illustration" width="100%"></a><br><a href="https://github.com/DrMo-Bhadmus/Random-select-code-with-Python."><strong>Random-select-code-with-Python.</strong></a><br>A Python giveaway picker that draws one winner from a list of entries. First built in 2021.<br><sub>Python · ★ 1 · Forks 0</sub></td><td width="50%" valign="top"><a href="https://github.com/DrMo-Bhadmus/CV"><img src="./assets/web.svg" alt="CV conceptual illustration" width="100%"></a><br><a href="https://github.com/DrMo-Bhadmus/CV"><strong>CV</strong></a><br>A three-page HTML portfolio from 2022 with a CV, interests page and contact links.<br><sub>HTML · ★ 1 · Forks 0</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/DrMo-Bhadmus/remixtest"><img src="./assets/contracts.svg" alt="remixtest conceptual illustration" width="100%"></a><br><a href="https://github.com/DrMo-Bhadmus/remixtest"><strong>remixtest</strong></a><br>Four early Solidity exercises covering state, mappings, inheritance and calls between contracts.<br><sub>Solidity · ★ 0 · Forks 0</sub></td><td width="50%" valign="top"><a href="https://github.com/DrMo-Bhadmus/MyPortfolio2025"><img src="./assets/resume.svg" alt="MyPortfolio2025 conceptual illustration" width="100%"></a><br><a href="https://github.com/DrMo-Bhadmus/MyPortfolio2025"><strong>MyPortfolio2025</strong></a><br>A single-page HTML résumé from 2025 covering education, work, volunteering and skills.<br><sub>HTML · ★ 0 · Forks 0</sub></td></tr>
-</table>
+In product and marketplace operations, I’ve worked on dashboards and automations for a property technology team. In my football community, I’ve built PFC Hub to keep fixtures, player statistics and predictions in one place.
 
-## 03 / Repository index
+## Selected code
 
-- [Students-Assigment](https://github.com/DrMo-Bhadmus/Students-Assigment) — Fork of Ophir student assignment: storage, inheritance and contract interaction. · Solidity · ★ 0 · Forks 0
-- [soliditysample](https://github.com/DrMo-Bhadmus/soliditysample) — Starting point for Solidity exercises in Remix and the department registry. · Not specified · ★ 0 · Forks 0
-- [birthday](https://github.com/DrMo-Bhadmus/birthday) — Personal HTML/CSS greeting card with Flexbox photo layout and poem. · HTML · ★ 0 · Forks 0
-- [html-portfolio](https://github.com/DrMo-Bhadmus/html-portfolio) — Guide to early HTML, CSS and linked-page exercises. · Not specified · ★ 0 · Forks 0
-- [alx-zero_day](https://github.com/DrMo-Bhadmus/alx-zero_day) — ALX coursework on tracked files, executable scripts and Git history. · Shell · ★ 0 · Forks 0
-- [zero_day](https://github.com/DrMo-Bhadmus/zero_day) — Ubuntu kernel identification exercise using uname. · Not specified · ★ 0 · Forks 0
-- [alx-pre_course](https://github.com/DrMo-Bhadmus/alx-pre_course) — ALX Git branches, Bash scripts and synchronisation exercises. · Shell · ★ 0 · Forks 0
-- [Mo-Bhadmus](https://github.com/DrMo-Bhadmus/Mo-Bhadmus) — Original 2021 GitHub profile and early project links. · Not specified · ★ 0 · Forks 0
-- [portfolio-site-](https://github.com/DrMo-Bhadmus/portfolio-site-) — Guide to portfolio and earlier web projects. · Not specified · ★ 0 · Forks 0
+| Project | A question behind the code |
+| --- | --- |
+| [Ophir department registry](https://github.com/DrMo-Bhadmus/Ophir-Department-Contract) | How can a Solidity contract keep every department entry while returning the latest headcount by name? |
+| [Random winner picker](https://github.com/DrMo-Bhadmus/Random-select-code-with-Python.) | What happens to the odds of winning a giveaway if someone appears on the list twice? |
+| [HTML résumé](https://github.com/DrMo-Bhadmus/MyPortfolio2025) | How can I organise a work history so that readers can scan roles and follow the details? |
 
-<sub>Public repository metadata snapshot: 2026-12-30. Illustrations are conceptual, not live application output or measured results. SVGs include a static initial frame; animation depends on the viewer.</sub>
+## Learning in public
+
+I’m interested in applied mathematics, machine learning, evaluation of AI systems and robotics. My earlier work is organised by topic below.
+
+- **Smart contracts** · [Remix experiments](https://github.com/DrMo-Bhadmus/remixtest) and [Ophir coursework](https://github.com/DrMo-Bhadmus/Students-Assigment)
+- **Web development** · [Portfolio history](https://github.com/DrMo-Bhadmus/portfolio-site-)
+- **Development tools** · [Git branches](https://github.com/DrMo-Bhadmus/alx-pre_course) and [Linux basics](https://github.com/DrMo-Bhadmus/zero_day)
+
+## Toolkit
+
+**Analysis and teaching** · Python, SQL, LaTeX  
+**Software** · JavaScript, HTML, CSS, Git, Supabase, Solidity
+
+## Repository index
+
+<!-- repositories:start -->
+| Repository | Description | Language | Stars | Forks |
+| --- | --- | --- | ---: | ---: |
+| [alx-pre_course](https://github.com/DrMo-Bhadmus/alx-pre_course) | ALX pre-course exercises on Git branches, Bash scripts and synchronising changes. | Shell | 0 | 0 |
+| [alx-zero_day](https://github.com/DrMo-Bhadmus/alx-zero_day) | ALX coursework on tracked files, executable scripts and Git history. | Shell | 0 | 0 |
+| [birthday](https://github.com/DrMo-Bhadmus/birthday) | A personal greeting card built with HTML and CSS, featuring a Flexbox photo layout and a poem. | HTML | 0 | 0 |
+| [CV](https://github.com/DrMo-Bhadmus/CV) | A three-page HTML portfolio from 2022 with a CV, interests page and contact links. | HTML | 1 | 0 |
+| [html-portfolio](https://github.com/DrMo-Bhadmus/html-portfolio) | A guide to my early web development exercises with HTML, CSS and linked pages. | — | 0 | 0 |
+| [Mo-Bhadmus](https://github.com/DrMo-Bhadmus/Mo-Bhadmus) | My original GitHub profile from 2021, with links to my current profile and early programming projects. | — | 0 | 0 |
+| [portfolio-site-](https://github.com/DrMo-Bhadmus/portfolio-site-) | A guide to my portfolio and earlier web projects, from a three-page CV to a single-page résumé. | — | 0 | 0 |
+| [remixtest](https://github.com/DrMo-Bhadmus/remixtest) | Four early Solidity exercises covering state, mappings, inheritance and calls between contracts. | Solidity | 0 | 0 |
+| [soliditysample](https://github.com/DrMo-Bhadmus/soliditysample) | A starting point for my Solidity exercises in Remix and the Ophir department registry. | — | 0 | 0 |
+| [Students-Assigment](https://github.com/DrMo-Bhadmus/Students-Assigment) | My fork of the Ophir Institute student assignment on Solidity storage, inheritance and contract interaction. | Solidity | 0 | 0 |
+| [zero_day](https://github.com/DrMo-Bhadmus/zero_day) | An ALX exercise on identifying the running kernel in an Ubuntu virtual machine with uname. | — | 0 | 0 |
+<!-- repositories:end -->
+
+<sub>Public repository index refreshed daily. Selected code is curated separately.</sub>
